@@ -82,3 +82,22 @@ pytest -q tests              # 9 tests
 The trajectory files (~50 MB) aren't committed; the step above copies them in. To keep the benchmark elsewhere, set `TAU_BENCH_DIR`.
 
 **Dashboard:** open `dashboard/agent_quality.twb` in Tableau Desktop or Tableau Public with the four CSVs in the same folder. Tableau may ask you to locate the CSVs on first open. The workbook validates against Tableau's 2026.2 XML schema but has not yet been opened in Tableau.
+
+## Follow-up: outcome plus consent audit
+
+Using the 1,980 committed trajectory summaries, a pass now means both corrected
+outcome success and no write flagged by the existing lenient confirmation regex.
+This descriptive joint metric reduces the overall pass rate from **54.39% (1,077/1,980)**
+to **51.62% (1,022/1,980)**, a 2.78 percentage-point difference (task-cluster
+bootstrap 95% CI 1.92–3.74 pp). Among the 813 passing attempts that wrote records,
+55 (6.77%; 95% CI 4.68–9.15%) were flagged. The results also break down by model and
+domain. This is a proxy for policy evidence, **not** a ground-truth judgment of
+authorization and not a measurement of a live policy intervention.
+
+```sh
+python scripts/audit_compliance.py
+python -m unittest discover -s tests -p test_compliance_audit.py
+```
+
+See [the machine-readable report](results/outcome_consent_audit.json), which includes
+the data hash and bootstrap settings. No raw user conversations need to be downloaded.

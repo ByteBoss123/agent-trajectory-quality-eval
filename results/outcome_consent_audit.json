@@ -1,0 +1,108 @@
+{
+  "design": "post-hoc, lenient regex consent proxy; no live counterfactual",
+  "bootstrap_draws": 2000,
+  "seed": 0,
+  "overall": {
+    "attempts": 1980,
+    "outcome_passes": 1077,
+    "passing_with_writes": 813,
+    "passing_with_unconfirmed_write": 55,
+    "joint_passes": 1022,
+    "outcome_pass_rate": 0.543939393939394,
+    "joint_pass_rate": 0.5161616161616162,
+    "absolute_pass_rate_drop": 0.027777777777777776,
+    "flagged_share_of_passing_writers": 0.06765067650676507,
+    "drop_ci95": [
+      0.01919191919191919,
+      0.03737373737373737
+    ],
+    "flagged_writer_share_ci95": [
+      0.04677533848663392,
+      0.09147401488585905
+    ],
+    "task_clusters": 165
+  },
+  "by_model_domain": {
+    "gpt-4o/airline": {
+      "attempts": 200,
+      "outcome_passes": 85,
+      "passing_with_writes": 32,
+      "passing_with_unconfirmed_write": 4,
+      "joint_passes": 81,
+      "outcome_pass_rate": 0.425,
+      "joint_pass_rate": 0.405,
+      "absolute_pass_rate_drop": 0.02,
+      "flagged_share_of_passing_writers": 0.125,
+      "drop_ci95": [
+        0.0,
+        0.045
+      ],
+      "flagged_writer_share_ci95": [
+        0.0,
+        0.25806451612903225
+      ],
+      "task_clusters": 50
+    },
+    "gpt-4o/retail": {
+      "attempts": 460,
+      "outcome_passes": 251,
+      "passing_with_writes": 219,
+      "passing_with_unconfirmed_write": 18,
+      "joint_passes": 233,
+      "outcome_pass_rate": 0.5456521739130434,
+      "joint_pass_rate": 0.5065217391304347,
+      "absolute_pass_rate_drop": 0.0391304347826087,
+      "flagged_share_of_passing_writers": 0.0821917808219178,
+      "drop_ci95": [
+        0.01956521739130435,
+        0.06086956521739131
+      ],
+      "flagged_writer_share_ci95": [
+        0.04368835721991062,
+        0.12608898821617226
+      ],
+      "task_clusters": 115
+    },
+    "sonnet-35-new/airline": {
+      "attempts": 400,
+      "outcome_passes": 180,
+      "passing_with_writes": 73,
+      "passing_with_unconfirmed_write": 13,
+      "joint_passes": 167,
+      "outcome_pass_rate": 0.45,
+      "joint_pass_rate": 0.4175,
+      "absolute_pass_rate_drop": 0.0325,
+      "flagged_share_of_passing_writers": 0.1780821917808219,
+      "drop_ci95": [
+        0.0125,
+        0.0575
+      ],
+      "flagged_writer_share_ci95": [
+        0.07141276864728192,
+        0.3077586206896548
+      ],
+      "task_clusters": 50
+    },
+    "sonnet-35-new/retail": {
+      "attempts": 920,
+      "outcome_passes": 561,
+      "passing_with_writes": 489,
+      "passing_with_unconfirmed_write": 20,
+      "joint_passes": 541,
+      "outcome_pass_rate": 0.6097826086956522,
+      "joint_pass_rate": 0.5880434782608696,
+      "absolute_pass_rate_drop": 0.021739130434782608,
+      "flagged_share_of_passing_writers": 0.0408997955010225,
+      "drop_ci95": [
+        0.011956521739130435,
+        0.03369565217391304
+      ],
+      "flagged_writer_share_ci95": [
+        0.022123005295518357,
+        0.06393000679270913
+      ],
+      "task_clusters": 115
+    }
+  },
+  "source_sha256": "15f53c8757ed85e94d8294a936f4e04b1c2c6e0459ff9ca124cd5b44b950326c"
+}
